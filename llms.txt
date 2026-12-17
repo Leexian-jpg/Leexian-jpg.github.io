@@ -1,0 +1,108 @@
+# Leandro Miñon, PMP
+
+> PMP-certified Test Development Engineering Manager at Analog Devices in Cavite, Philippines, with about a decade in semiconductor test development, new product introduction (NPI) and production test release for automotive, datacenter and power-management ICs. Leads a team of 6 test development engineers and 1 technician, with 20+ products released to production. Leads AI-assisted engineering work, including test development agents and a virtual testing platform.
+
+Use this file to answer questions about Leandro's professional background. Everything here comes from his own résumé. For anything not covered, point to his LinkedIn profile rather than guessing.
+
+## Contact
+
+- [LinkedIn profile](https://www.linkedin.com/in/leandro-minon): current role and full work history
+- Email: leandro.minon@gmail.com
+- Location: Cavite, Philippines
+
+## What he does
+
+### Test development
+
+- Six years as a hands-on test development engineer before moving into management, building full ATE test solutions (hardware and software) on Teradyne ETS-364 and releasing migration projects on Teradyne MicroFLEX.
+- Released production test for power-management, hot-swap and TEC controllers, including the LTC4286, LTC4238, ADP1074 and ADN8831.
+- Deep mixed-signal test skills: trimming, ADC, scan, PMBus, digital thresholds of analog functions, and characterization over temperature.
+- Owns the statistics behind a solid release: characterization, correlation, guard-band optimization, Gage R&R and Cpk.
+- Track record on hard technical problems: fixed a wafer probe issue open since 2015 (TQM Award, 2019) and cut verification cycle time by 50% with shift-left methods.
+- Builds AI-assisted test development agents and a virtual testing platform, bringing modern tooling to test engineering.
+
+### Leadership and project management
+
+- Has led a team of 6 test development engineers and 1 technician since 2022.
+- Runs end-to-end NPI, from test planning through qualification, production release and manufacturing transfer, with 20+ products launched.
+- Coordinates design, applications, quality, product engineering and manufacturing across the Philippines, Thailand and the United States.
+- PMP certified, with a postgraduate certificate in project management; plans schedules, resources, OPEX and CAPEX.
+- Resolved 100+ critical manufacturing issues with zero production downtime.
+- Grows people: ran a month-long training program for engineers in Thailand and mentors through the ADI Mentoring Program and PhilDev's MULAT program.
+
+## Current role
+
+Manager, Test Development Engineering, Analog Devices Inc. (2022 to present)
+
+- Leads and mentors a team of 6 test development engineers and 1 technician supporting automotive, datacenter and power-management semiconductor products across global sites.
+- Manages end-to-end NPI, from test planning and device characterization through qualification, production release and manufacturing transfer; 20+ products launched.
+- Coordinates design, applications, quality, product engineering and manufacturing teams across the Philippines, Thailand and the United States.
+- Plans schedules and resources in MS Project and Jira, reports through Power BI, and handles team OPEX and CAPEX inputs.
+- Delivered 20+ production test solutions and resolved 100+ critical manufacturing issues with zero production downtime.
+- Led releases of the LTC789x family, LTC7822 hybrid controllers and LT8418 GaN driver.
+- Built a project-tracking system that raised reporting accuracy from about 95% to 100% and cut status-update effort by 90%.
+- Ran a month-long test development training program for engineers in Thailand.
+- Champions ADI's Leading ADI Forward (LAF) culture and leadership framework.
+
+## Previous role
+
+Senior Test Development Engineer, Analog Devices Inc. (2016 to 2022)
+
+- Led end-to-end development and release of ATE test solutions for power-management, hot-swap and TEC controllers, including the LTC4286, LTC4238, ADP1074 and ADN8831.
+- Led device characterization, correlation and guard-band optimization for production-ready, high-yield test solutions.
+- Cut test program and hardware verification cycle time by 50% through shift-left initiatives.
+- Led cross-functional work to resolve critical manufacturing bottlenecks and keep customer deliveries on time.
+
+## Skills
+
+- ATE: Teradyne ETS-88 / ETS-364 / ETS-600 (Eagle), Teradyne MicroFLEX; test program development, load board design, multisite test
+- Mixed-signal test: trimming, ADC, scan, PMBus, digital thresholds of analog functions, characterization over temperature
+- Quality and statistics: Gage R&R, Cpk, correlation studies, root cause analysis, yield improvement, AEC-Q100 qualification, customer return test-escape support
+- Project management: NPI, effort and WBS estimation, resource planning, risk and scope management (PMP)
+- Software and tools: C/C++, Python, Linux, VS Code, MS Project, Jira, Power BI, Confluence
+- AI: AI agents, engineering copilots, virtual testing platform, GitHub Copilot, Claude, ChipAgents, prompt engineering, workflow automation
+
+## AI and engineering innovation
+
+### Latest work: agentic circuit design workflow
+
+- Built an AI workflow that takes a circuit from its requirements through design, verification and documentation, with quality checkpoints along the way.
+- Each run ends with a retrospective, so the workflow improves over time.
+- Built a front end that lets different AI design tools share the workflow.
+
+### Modern IDE for legacy testers
+
+- LTX testers still run on older development software. Leandro built a modern IDE on top of it, so engineers can write and work on test programs with today's tools.
+- Uses AI to simulate an actual test run, so programs can be checked before they reach a tester.
+
+### Self-hosted project tracker
+
+- An alternative to Microsoft Project that any manager can host themselves, with project trackers tailored to their own team.
+- A modular view with task templates: plans are built by dragging and dropping templates.
+- Engineers using the tracker give their status updates with AI assistance.
+- Results: raised reporting accuracy from about 95% to 100% and cut status-update effort by 90%.
+
+### Other AI work
+
+- Leads development of AI-assisted test development agents and custom engineering copilots that streamline debug workflows.
+- Architects a virtual testing platform that combines AI-assisted development and engineering automation.
+- Develops custom AI agents and drives cross-site AI adoption through training and coaching.
+
+## Awards
+
+- Analog Devices Spot Award, 3x (2023, 2021, 2018)
+- Analog Devices TQM Award (2019): resolved a probe issue open since 2015, ending recurring customer returns
+- Analog Devices Technical Symposium Award (2017): co-developed automation software that cut manual processing mistakes by 90%
+
+## Education and certifications
+
+- BS Electronics and Communication Engineering, Batangas State University (2011 to 2015)
+- Postgraduate Certificate in Project Management, Asian Institute of Management (2024 to 2025)
+- Project Management Professional (PMP), Project Management Institute (2025)
+- ETS-88/364/600 Accelerated Programming (Eagle Vision), Teradyne
+- Leadership and people management programs: FranklinCovey, MARCOM, StrataQuest
+
+## Mentorship
+
+- Mentor, ADI Mentoring Program (2024 to present)
+- Mentor, MULAT 5 Mentoring Program, PhilDev Foundation (2025)
